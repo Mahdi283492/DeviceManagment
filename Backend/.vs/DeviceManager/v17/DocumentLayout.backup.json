@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\devicemanager\\controllers\\phonenumbercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\controllers\\phonenumbercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|c:\\users\\admin\\source\\repos\\devicemanager\\devicemanager\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|c:\\users\\admin\\source\\repos\\devicemanager\\devicemanager\\models\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\models\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|c:\\users\\admin\\source\\repos\\devicemanager\\devicemanager\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\devicemanager\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\devicemanager\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\devicemanager\\models\\phonenumberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\models\\phonenumberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\devicemanager\\models\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\models\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\devicemanager\\models\\phonenumberstatusreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\models\\phonenumberstatusreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\devicemanager\\models\\clienttypereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\models\\clienttypereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\devicemanager\\models\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{396CFBFC-FB14-4646-8926-1512A4C05B67}|DeviceManager\\DeviceManager.csproj|solutionrelative:devicemanager\\models\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "DeviceManager\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:03:06.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserLogin.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\UserLogin.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Models\\UserLogin.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\UserLogin.cs",
+              "RelativeToolTip": "DeviceManager\\Models\\UserLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:55:09.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Controllers\\ReservationsController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "DeviceManager\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAIwKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:41:48.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PhoneNumberController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Controllers\\PhoneNumberController.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Controllers\\PhoneNumberController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Controllers\\PhoneNumberController.cs",
+              "RelativeToolTip": "DeviceManager\\Controllers\\PhoneNumberController.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAkwKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:41:35.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PhoneNumber.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\PhoneNumber.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Models\\PhoneNumber.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\PhoneNumber.cs",
+              "RelativeToolTip": "DeviceManager\\Models\\PhoneNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:40:32.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\Reservation.cs",
+              "RelativeToolTip": "DeviceManager\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:40:16.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "DeviceManager\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:36:06.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PhoneNumberDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\PhoneNumberDto.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Models\\PhoneNumberDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\PhoneNumberDto.cs",
+              "RelativeToolTip": "DeviceManager\\Models\\PhoneNumberDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:35:10.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PhoneNumberStatusReport.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\PhoneNumberStatusReport.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Models\\PhoneNumberStatusReport.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\PhoneNumberStatusReport.cs",
+              "RelativeToolTip": "DeviceManager\\Models\\PhoneNumberStatusReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:34:39.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClientTypeReport.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\ClientTypeReport.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Models\\ClientTypeReport.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\ClientTypeReport.cs",
+              "RelativeToolTip": "DeviceManager\\Models\\ClientTypeReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:33:56.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\Device.cs",
+              "RelativeDocumentMoniker": "DeviceManager\\Models\\Device.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Source\\Repos\\DeviceManager\\DeviceManager\\Models\\Device.cs",
+              "RelativeToolTip": "DeviceManager\\Models\\Device.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:29:11.497Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

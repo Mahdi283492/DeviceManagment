@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="deviceApp">
+<head>
+  <meta charset="UTF-8">
+  <title>Device Manager</title>
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.8/angular.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-bootstrap/0.14.3/ui-bootstrap-tpls.min.js"></script>
+  <script src="../Script/app.js"></script>
+  <script src="../Script/controllers/navbarController.js"></script>
+  <script src="../Script/controllers/deviceController.js"></script>
+  <link rel="stylesheet" href="../style/style.css">
+  <script>
+    if (localStorage.getItem("loggedIn") !== "true") {
+        window.location.href = "Login.html";
+    }
+  </script>
+</head>
+
+<body>
+  <nav class="navbar navbar-default" ng-controller="NavbarController">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="#">Device Manager</a>
+    </div>
+    <ul class="nav navbar-nav">
+      <li><a href="Client.html">Clients</a></li>
+      <li><a href="PhoneNumber.html">Phone Numbers</a></li>
+      <li><a href="Reservation.html">Reservations</a></li>
+      <li><a href="Device.html">Devices</a></li>
+      <li><a href="ClientReport.html">Client Report</a></li>
+      <li><a href="DeviceReport.html">Device Report</a></li>
+    </ul>
+    <ul class="nav navbar-nav navbar-right">
+      <li class="navbar-text">Welcome, {{username}}</li>
+      <li><a href="#" ng-click="logout()"><span class="glyphicon glyphicon-log-out"></span> Logout</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container mt-5" ng-controller="DeviceController">
+  <h2 class="mb-4">Devices</h2>
+  <div ng-if="message" class="alert" ng-class="{'alert-success': messageType==='success','alert-danger':messageType==='error'}">
+    {{message}}
+  </div>
+
+  <div class="input-group mb-3">
+    <button class="btn btn-primary" ng-click="openAddModal()">Add Device</button>
+  </div>
+
+  <div class="input-group mb-3">
+    <input type="text" class="form-control" placeholder="Search device..." ng-model="searchTerm">
+    <span class="input-group-btn">
+      <button class="btn btn-secondary" ng-click="searchDevice()">Search</button>
+    </span>
+  </div>
+
+  <table class="table table-bordered table-hover">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr ng-repeat="device in filteredDevices">
+        <td>{{device.id}}</td>
+        <td>{{device.name}}</td>
+        <td>
+          <button class="btn btn-sm btn-warning" ng-click="openEditModal(device)">Edit</button>
+          <button class="btn btn-sm btn-danger" ng-click="deleteDevice(device)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<script type="text/ng-template" id="deviceModal.html">
+  <div class="modal-header">
+    <h3 class="modal-title">{{modalTitle}}</h3>
+  </div>
+  <div class="modal-body">
+    <input type="text" class="form-control" ng-model="deviceName" placeholder="Enter device name">
+    <div class="text-danger" ng-if="error">{{error}}</div>
+  </div>
+  <div class="modal-footer">
+    <button class="btn btn-primary" ng-click="save()">Save</button>
+    <button class="btn btn-default" ng-click="cancel()">Cancel</button>
+  </div>
+</script>
+</body>
+</html>

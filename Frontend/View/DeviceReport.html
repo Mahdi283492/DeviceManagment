@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="deviceApp">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Device Report</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.8/angular.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-bootstrap/0.14.3/ui-bootstrap-tpls.min.js"></script>
+    <script src="../Script/app.js"></script>
+    <script src="../Script/controllers/PhoneStatusPerDeviceController.js"></script>
+    <script src="../Script/controllers/navbarController.js"></script>
+<script>
+    if (localStorage.getItem("loggedIn") !== "true") {
+        window.location.href = "Login.html";
+    }
+</script>
+
+</head>
+
+<body>
+
+   <nav class="navbar navbar-default" ng-controller="NavbarController">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="#">Device Manager</a>
+    </div>
+    <ul class="nav navbar-nav">
+      <li><a href="Client.html">Clients</a></li>
+      <li><a href="PhoneNumber.html">Phone Numbers</a></li>
+      <li><a href="Reservation.html">Reservations</a></li>
+            <li><a href="index.html">Devices</a></li>
+
+      <li><a href="ClientReport.html">Client Report</a></li>
+      <li><a href="DeviceReport.html">Device Report</a></li>
+    </ul>
+    <ul class="nav navbar-nav navbar-right">
+      <li class="navbar-text">Welcome, {{username}}</li>
+      <li><a href="#" ng-click="logout()"><span class="glyphicon glyphicon-log-out"></span> Logout</a></li>
+    </ul>
+  </div>
+</nav>
+
+    <div class="container" ng-controller="PhoneStatusPerDeviceController" style="margin-top:30px;">
+    
+        <div class="well text-center" style="background-color:#e1e1e1; border-radius:5px;">
+            <h3 style="color:#337ab7; font-weight:bold;">PHONE NUMBERS REPORT</h3>
+        </div>
+
+   
+        <div class="form-inline" style="margin-top:20px; margin-bottom:15px;">
+            <label for="deviceSelect">Select Device: </label>
+            <select id="deviceSelect" class="form-control" ng-model="selectedDevice" ng-change="loadData()">
+                <option value="">-- Select Device --</option>
+                <option ng-repeat="device in devices" value="{{device.id}}">{{device.name}}</option>
+            </select>
+
+            <label for="statusSelect" style="margin-left:10px;">Select Status: </label>
+            <select id="statusSelect" class="form-control" ng-model="selectedStatus" ng-change="loadData()">
+                <option value="">All</option>
+                <option value="Reserved">Reserved</option>
+                <option value="Unreserved">Unreserved</option>
+            </select>
+        </div>
+
+      
+        <table class="table table-bordered table-hover">
+            <thead>
+                <tr class="active">
+                    <th>Device Name</th>
+                    <th>Phone Number Status</th>
+                    <th># of Phone Numbers</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr ng-repeat="item in reportData">
+                    <td>{{item.device}}</td>
+                    <td>{{item.status}}</td>
+                    <td>{{item.count}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

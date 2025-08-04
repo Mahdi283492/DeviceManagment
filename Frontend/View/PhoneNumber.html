@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="deviceApp">
+<head>
+  <meta charset="UTF-8">
+  <title>Phone Numbers</title>
+  <link rel="stylesheet" href="../style/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.8/angular.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-bootstrap/0.14.3/ui-bootstrap-tpls.min.js"></script>
+  <script src="../Script/app.js"></script>
+  <script src="../Script/controllers/phoneNumberController.js"></script>
+  <script src="../Script/directives/deviceSelector.js"></script>
+  <script src="../Script/directives/phoneNumberSelector.js"></script>
+  <script src="../Script/controllers/navbarController.js"></script>
+  <script>
+      if (localStorage.getItem("loggedIn") !== "true") {
+          window.location.href = "Login.html";
+      }
+  </script>
+</head>
+<body>
+
+<nav class="navbar navbar-default" ng-controller="NavbarController">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="#">Device Manager</a>
+    </div>
+    <ul class="nav navbar-nav">
+      <li><a href="Client.html">Clients</a></li>
+      <li><a href="PhoneNumber.html">Phone Numbers</a></li>
+      <li><a href="Reservation.html">Reservations</a></li>
+            <li><a href="index.html">Devices</a></li>
+
+      <li><a href="ClientReport.html">Client Report</a></li>
+      <li><a href="DeviceReport.html">Device Report</a></li>
+    </ul>
+    <ul class="nav navbar-nav navbar-right">
+      <li class="navbar-text">Welcome, {{username}}</li>
+      <li><a href="#" ng-click="logout()"><span class="glyphicon glyphicon-log-out"></span> Logout</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container mt-5" ng-controller="PhoneNumberController">
+  <h2>Phone Numbers</h2>
+
+  <div ng-if="successMessage" class="alert alert-success">{{ successMessage }}</div>
+
+  <div class="input-group mb-3">
+    <button class="btn btn-primary" ng-click="openModal()">Add Phone Number</button>
+  </div>
+
+  <div class="form-group mb-3">
+    <input type="text" class="form-control" placeholder="Search by number..." ng-model="searchTerm">
+  </div>
+
+  <div class="form-group mb-3">
+    <label>Filter by Device:</label>
+    <select class="form-control" ng-model="selectedDevice" ng-change="search()">
+      <option value="">All Devices</option>
+      <option ng-repeat="d in devices" value="{{d.name}}">{{d.name}}</option>
+    </select>
+  </div>
+
+  <button class="btn btn-secondary mb-3" ng-click="search()">Search</button>
+
+  <table class="table table-bordered table-hover">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Client ID</th>
+        <th>Number</th>
+        <th>Device</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr ng-repeat="phone in filteredPhones">
+        <td>{{phone.id}}</td>
+        <td>{{phone.clientId}}</td>
+        <td>{{phone.number}}</td>
+        <td>{{phone.deviceName || 'N/A'}}</td>
+        <td>
+          <button class="btn btn-sm btn-warning" ng-click="openModal(phone)">Edit</button>
+          <button class="btn btn-sm btn-danger" ng-click="deletePhone(phone)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Modal Template -->
+<script type="text/ng-template" id="phoneModal.html">
+  <form name="phoneForm" novalidate>
+    <div class="modal-header">
+      <h3 class="modal-title">{{modalTitle}}</h3>
+    </div>
+    <div class="modal-body">
+      <div class="form-group" ng-class="{'has-error': phoneForm.clientId.$touched && phoneForm.clientId.$invalid}">
+        <label>Client ID</label>
+        <input type="number" name="clientId" class="form-control" ng-model="formData.clientId" placeholder="Client ID" required>
+        <div class="help-block" ng-show="phoneForm.clientId.$touched && phoneForm.clientId.$error.required">Client ID is required.</div>
+      </div>
+
+      <div class="form-group" ng-class="{'has-error': phoneForm.number.$touched && phoneForm.number.$invalid}">
+        <label>Phone Number</label>
+        <input type="text" name="number" class="form-control" ng-model="formData.number"
+               placeholder="Phone Number" required ng-pattern="/^\d{8,15}$/">
+        <div class="help-block" ng-show="phoneForm.number.$touched && phoneForm.number.$error.required">Phone number is required.</div>
+        <div class="help-block" ng-show="phoneForm.number.$error.pattern">Must be digits only (8–15 digits).</div>
+      </div>
+
+      <div class="form-group">
+        <device-selector selected-device-id="formData.deviceId" devices="devices"></device-selector>
+      </div>
+
+      <div class="text-danger" ng-if="error">{{ error }}</div>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-primary" ng-click="savePhone()" ng-disabled="phoneForm.$invalid">Save</button>
+      <button type="button" class="btn btn-default" ng-click="cancel()">Cancel</button>
+    </div>
+  </form>
+</script>
+</body>
+</html>
